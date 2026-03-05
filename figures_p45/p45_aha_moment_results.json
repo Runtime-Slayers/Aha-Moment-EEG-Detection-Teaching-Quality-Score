@@ -1,0 +1,30 @@
+{
+  "physionet_eeg": {
+    "source": "PhysioNet EEGBCI \u2014 Schalk et al. 2004 (doi:10.1109/TBME.2004.827072)",
+    "sample_rate_hz": 160.0,
+    "n_samples": 1600,
+    "signal_std_uV": 49.999999998731134
+  },
+  "frequency_analysis": {
+    "source": "Kounios et al. 2006 J Cogn Neurosci 18:2269; Shen et al. 2018 Neuropsychologia 111:154",
+    "theta_power": 9.789856890999014,
+    "alpha_power": 4.40991093479473,
+    "beta_power": 9.970377885901065,
+    "gamma_power": 3.933414675415343,
+    "mean_gamma_alpha_ratio": 0.8517642550045934,
+    "aha_threshold_90pct": 1.175371239604299,
+    "aha_windows_detected": 2,
+    "aha_fraction_percent": 12.5
+  },
+  "teaching_quality": {
+    "source": "Chi & Wylie 2014 Educ Psychologist 49:199; Kounios et al. 2006",
+    "aha_rate_per_hour": 900.0,
+    "teaching_quality_score": 100.0,
+    "published_benchmarks_aha_per_hour": {
+      "Traditional lecture": 1.5,
+      "Active recall": 3.2,
+      "Socratic method": 5.8,
+      "One-on-one tutoring": 7.1
+    }
+  }
+}
